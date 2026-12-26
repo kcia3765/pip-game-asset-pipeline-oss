@@ -1,6 +1,6 @@
 # PIP Game Asset Pipeline
 
-**Private pre-release candidate.** Original static-prop workflow for locating, verifying and converting selected NVIDIA SimReady assets into Blender and Godot-compatible game content. The package does not ship assets, catalog data, binaries, sample game code, credentials or downloaded dependencies.
+**Experimental early release.** Original static-prop workflow for locating, verifying and converting selected NVIDIA SimReady assets into Blender and Godot-compatible game content. The package does not ship assets, catalog data, binaries, sample game code, credentials or downloaded dependencies.
 
 ## Overview
 - Explicit metadata indexing, English/Korean token search, bounded package selection and content-addressed cache.
@@ -23,4 +23,4 @@ python scripts/run_pipeline.py "coffee mug" --download --out out/mug --max-mib 6
 ```
 Preview is offline when the index exists. Conversion is for reviewed, trusted packages only; it is not an untrusted-file sandbox. See [SECURITY.md](SECURITY.md). Use an isolated non-privileged environment, a fresh output directory and a dedicated cache. Confirm source terms and package-level rights before acquisition. No full dataset download.
 
-Run offline boundary tests with `python -m unittest discover -s tests -v`. See [SKILL.md](SKILL.md), [engine workflow](references/engines.md) and [contributing guidance](CONTRIBUTING.md). The original project source is licensed GPL-3.0-or-later; see LICENSE (GPL version 3 text). Third-party assets and dependencies retain their own terms. Public distribution of this candidate awaits the maintainer’s release decision.
+Run offline boundary tests with `python -m unittest discover -s tests -v`. See [SKILL.md](SKILL.md), [engine workflow](references/engines.md) and [contributing guidance](CONTRIBUTING.md). The original project source is licensed GPL-3.0-or-later; see LICENSE (GPL version 3 text). Third-party assets and dependencies retain their own terms. This early release is intended for reviewed, trusted static-prop packages only. Community adoption and broad asset compatibility have not yet been established.
